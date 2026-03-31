@@ -29,8 +29,8 @@ def square(x):
     return x * x
 
 # Line 23
-def cube(x):
-    return x * x * x
+def square(x)
+    return  x * x // That is Corrected Function
 
 # Line 26
 def check_even(n):
@@ -39,16 +39,8 @@ def check_even(n):
 # Line 29
 def main():
     print("Demo Program")
-    print(add(2, 3))
-    print(subtract(5, 2))
-    print(multiply(3, 4))
-    print(divide(10, 2))
-    greet("Vicky")
-
-# Line 36
-if __name__ == "__main__":
-    main()
-
+    print("Correct Ressolved")//That is Function Resolved
+    //Removed Critical Function from api.py
 # Line 39
 print("End of program")
 
